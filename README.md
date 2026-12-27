@@ -61,3 +61,14 @@
 `.github/workflows/ci.yml`
 
 هادا الملف بيشتغل لحالو كل ما ارفع تعديل على GitHub، وبيبني المشروع بـ `mvn -B clean package` مشان نتأكد إنو الكود سليم.
+
+## معلومات الفريق
+
+- **رقم التيم:** 86
+- **رابط GitHub للمشروع:** https://github.com/ShahedAlali/book-library-homework3
+
+| الاسم الثلاثي   | الرقم الجامعي | رابط GitHub |
+|:----------------|:--------------| :--- |
+| شهد محمد هدال   | 1720050379    | https://github.com/ShahedAlali|
+| زينب خليل خلف   | 1722167173    | https://github.com/z22354708-ui |
+| بشرى خالد يونس  | 1722197385    | https://github.com/boushra1122 |
